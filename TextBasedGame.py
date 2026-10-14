@@ -1,7 +1,6 @@
 # Text-Based Adventure Game
 # Developed by: Spenser Fenton
 # IT-140 Intro to Scripting
-# Student ID: 2644740
 
 import os
 import time
